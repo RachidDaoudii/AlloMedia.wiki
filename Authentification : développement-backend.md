@@ -8,8 +8,10 @@ Express.js est un framework web minimaliste et flexible pour Node.js
 ### Respecter l'architecture:
 
 ### La gestion des erreurs:
+Gestion des erreurs robuste pour fournir des messages d'erreur significatifs et informatifs aux utilisateurs en cas de problèmes.
 
 ### Variables d'environnement:
+Les variables d'environnement, accessibles via process.env en JavaScript (Node.js), permettent une configuration externe pour gérer des données sensibles lors du développement et du déploiement.
 
 ### Database:
 **MongoDB:**
