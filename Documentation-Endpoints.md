@@ -1,0 +1,1 @@
+ceci est une brève explication pour chacun des points de terminaison d'authentification.
