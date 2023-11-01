@@ -22,6 +22,14 @@ Permet aux utilisateurs de se déconnecter de leur compte.
 
 
 # Route privée
+
+Une route privée est une route d'API qui ne peut être accédée que par les utilisateurs authentifiés. Pour définir une route privée, vous devez utiliser un middleware d'authentification.
+
 ### POST api/user/Client
+Permet aux utilisateurs de rôle client
+
 ### POST api/user/Livreur
+Permet aux utilisateurs de rôle Livreur
+
 ### POST api/user/Manager
+Permet aux utilisateurs de rôle Manager
