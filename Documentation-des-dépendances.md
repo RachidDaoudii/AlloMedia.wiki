@@ -1,0 +1,10 @@
+### JsonWebToken:
+### Mongoose:
+### bcryptjs:
+### Joi:
+### cors:
+### Jest:
+### nodeMailer:
+### Cookie-parser:
+### dotenv:
+### Swagger:
