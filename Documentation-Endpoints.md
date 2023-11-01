@@ -21,6 +21,7 @@ Permet aux utilisateurs d'activer leur compte en cliquant sur un lien dans un e-
 Permet aux utilisateurs de se déconnecter de leur compte.
 
 
-
-
 # Route privée
+### POST api/user/Client
+### POST api/user/Livreur
+### POST api/user/Manager
