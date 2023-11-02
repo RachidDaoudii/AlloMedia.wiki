@@ -10,4 +10,8 @@ react hook form est une bibliothèque React qui simplifie la gestion des formula
 `React-toastify`:
 react toastify est une bibliothèque React populaire utilisée pour afficher des notifications (toasts) dans vos applications web. Les toasts sont des messages d'information qui apparaissent généralement en haut ou en bas de l'écran et fournissent une brève rétroaction à l'utilisateur.
 
-`React Redux`:
+`React Toolkit`:
+Redux Toolkit est une bibliothèque officielle conçue pour simplifier le processus de gestion de l'état avec Redux. Elle fournit un ensemble d'outils et de conventions pour accélérer le développement d'applications Redux, tout en réduisant la quantité de code boilerplate nécessaire.
+
+`MDB`:
+MDB (Material Design for Bootstrap) est une bibliothèque qui combine le framework Bootstrap avec les principes du Material Design de Google. MDB est développé par MDBootstrap, et il fournit un ensemble complet de composants, styles et fonctionnalités pour créer des interfaces utilisateur modernes et réactives.
