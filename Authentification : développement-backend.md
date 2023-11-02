@@ -2,15 +2,15 @@ Cette page a pour objectif de présenter les principaux Concepts utilisés dans 
 
 ### technologies utilisées:
 
-**Express JS:**
+`Express JS:`
 Express.js est un framework web minimaliste et flexible pour Node.js.
 
-**ReactJS:**
+`ReactJS:`
 React.js est une bibliothèque JavaScript développée par Facebook, focalisée sur la création d'interfaces utilisateur interactives et modulaires pour les applications web.
 
 ### La gestion des erreurs:
 Gestion des erreurs robuste pour fournir des messages d'erreur significatifs et informatifs aux utilisateurs en cas de problèmes.
-utiliser **react-toastify** pour afficher cette erreurs
+utiliser `react-toastify` pour afficher cette erreurs
 
 ### Variables d'environnement:
 Les variables d'environnement, accessibles via process.env en JavaScript (Node.js), permettent une configuration externe pour gérer des données sensibles lors du développement et du déploiement.
