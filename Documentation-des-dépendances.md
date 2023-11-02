@@ -1,5 +1,5 @@
 ### JsonWebToken:
-Jsonwebtoken est une bibliothèque permettant de créer et de vérifier des token Web JSON (JWT). Il est couramment utilisé pour l'authentification et l'autorisation des utilisateurs en transmettant de manière sécurisée les informations utilisateur entre le client et le serveur.
+Jsonwebtoken est une bibliothèque permettant de créer et de vérifier des tokens Web JSON (JWT). Il est couramment utilisé pour l'authentification et l'autorisation des utilisateurs en transmettant de manière sécurisée les informations utilisateur entre le client et le serveur.
 
 ### Mongoose:
 Mongoose est une bibliothèque Node.js qui facilite l'interaction avec les bases de données MongoDB.
