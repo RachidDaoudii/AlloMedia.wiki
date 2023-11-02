@@ -30,3 +30,6 @@ C'est la page qui offre à l'utilisateur (rôle livreur) une vue d'ensemble de s
 
 ##### La page du profil du livreur
 C'est la page qui permet à l'utilisateur (rôle livreur) de visualiser et de mettre à jour son profil. La route est : `http://127.0.0.1:5173/livreur/me`
+
+#### La page de déconnexion
+C'est la page qui permet à l'utilisateur de se déconnecter de son compte. Lorsqu'il accède à cette page, il est déconnecté et redirigé vers la page d'accueil ou une page de connexion. La route est : `http://127.0.0.1:5173/logout`
