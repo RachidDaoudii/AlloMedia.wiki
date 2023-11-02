@@ -16,8 +16,17 @@ C'est la page qui offre à l'utilisateur la possibilité de définir un nouveau 
 #### La page du tableau de bord du client
 C'est la page qui offre à l'utilisateur (rôle client) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/client`
 
+##### La page du profil du client
+C'est la page qui permet à l'utilisateur (rôle client) de visualiser et de mettre à jour son profil. La route est : `http://127.0.0.1:5173/client/me`
+
 #### La page du tableau de bord du manager
 C'est la page qui offre à l'utilisateur (rôle manager) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/manager`
 
+##### La page du profil du manager
+C'est la page qui permet à l'utilisateur (rôle manager) de visualiser et de mettre à jour son profil. La route est : `http://127.0.0.1:5173/manager/me`
+
 #### La page du tableau de bord du livreur
 C'est la page qui offre à l'utilisateur (rôle livreur) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/livreur`
+
+##### La page du profil du livreur
+C'est la page qui permet à l'utilisateur (rôle livreur) de visualiser et de mettre à jour son profil. La route est : `http://127.0.0.1:5173/livreur/me`
