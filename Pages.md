@@ -14,10 +14,10 @@ C'est la page qui offre à l'utilisateur la possibilité de récupérer son comp
 C'est la page qui offre à l'utilisateur la possibilité de définir un nouveau mot de passe après avoir cliqué sur le lien reçu par e-mail, puis de saisir un nouveau mot de passe valide. La route est : `http://127.0.0.1:5173/forgetpassworduser/?token=token`
 
 #### La page du tableau de bord du client
-C'est la page qui offre à l'utilisateur (rôle client) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : http://127.0.0.1:5173/client
+C'est la page qui offre à l'utilisateur (rôle client) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/client`
 
 #### La page du tableau de bord du manager
-C'est la page qui offre à l'utilisateur (rôle manager) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : http://127.0.0.1:5173/manager
+C'est la page qui offre à l'utilisateur (rôle manager) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/manager`
 
 #### La page du tableau de bord du livreur
-C'est la page qui offre à l'utilisateur (rôle livreur) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : http://127.0.0.1:5173/livreur
+C'est la page qui offre à l'utilisateur (rôle livreur) une vue d'ensemble de ses données et activités après s'être connecté avec succès. Le tableau de bord peut contenir des informations telles que des statistiques, des graphiques et des liens rapides vers d'autres fonctionnalités. La route est : `http://127.0.0.1:5173/livreur`
